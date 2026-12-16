@@ -1,0 +1,2 @@
+# Projects deployed onto this VPS; each gets /opt/<project>
+projects: []

@@ -6,6 +6,11 @@ locals {
       location    = "nbg1"
       image       = "ubuntu-26.04"
     }
+    beta = {
+      server_type = "cax11"
+      location    = "nbg1"
+      image       = "ubuntu-26.04"
+    }
   }
 }
 
