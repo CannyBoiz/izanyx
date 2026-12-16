@@ -22,4 +22,4 @@ Until the bulletin says new releases are safe:
 - Pin any new provider to an exact version published before 2026-12-05.
 - Ask the user before upgrading Terraform or a provider, or changing `required_version` or a `.terraform.lock.hcl`.
 
-When the bulletin gives the all-clear, upgrade, relax `required_version`, commit the new lock files and delete this section.
+When the bulletin gives the all-clear: `sudo apt-mark unhold terraform` (the user installs Terraform from apt and holds it there), upgrade Terraform and the providers, relax `required_version`, commit the new lock files and delete this section.
