@@ -22,3 +22,8 @@ import {
   to = hcloud_server.vps["alpha"]
   id = "128869349"
 }
+
+import {
+  to = hcloud_server.vps["beta"]
+  id = "181065763"
+}
